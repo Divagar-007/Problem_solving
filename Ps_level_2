@@ -1,0 +1,81 @@
+#  1. IMD Rainfall Alert System
+# The India Meteorological Department (IMD) issues color-coded weather alerts based on the amount of rainfall expected in a region:
+# Alert Color | Rainfall (mm) | Meaning
+# -------------------------------------
+# Green  | 0 - 15   | No warning, light rain expected
+# Yellow | 16 - 64  | Be updated â€“ moderate rain expected
+# Orange | 65 - 115 | Be prepared â€“ heavy rain expected
+# Red    | 116+     | Take action â€“ extremely heavy rain expected
+# Problem Statement:
+# Write a Python program that:
+#  Asks the user to enter the expected rainfall (in mm) for a given day.
+# Based on the input, prints out:
+#    - The alert color
+#    - The corresponding IMD message
+# Example Input/Output:
+# Example 1:
+# Enter the expected rainfall (in mm): 10
+# Alert: GREEN
+# Message: No warning, light rain expected.
+# Example 2:
+# Enter the expected rainfall (in mm): 78
+# Alert: ORANGE
+# Message: Be prepared heavy rain expected.
+# Example 3:
+# Enter the expected rainfall (in mm): 120
+# Alert: RED
+# Message: Take action  extremely heavy rain expected.
+
+def rain_fall_alert(a):
+    if a <= 15:
+        print("Alert: GREEN")
+        print("Message: No warning, light rain expected.")
+    elif a > 15 and a <= 64:
+        print("Alert: YELLOW")
+        print("Message: Be prepared heavy rain expected.")
+    elif a > 65 and a <= 115:
+        print("Alert: ORANGE")
+        print("Message: Be prepared heavy rain expected.")
+    elif a > 116:
+        print("Alert: RED")
+        print("Message: Take action  extremely heavy rain expected.")
+
+rain_fall_alert(int(input("Enter the expected rainfall (in mm): ")))
+
+# 2. Given a number print YES if the last digit is a 6 or not
+
+def Digit(a):
+    if a % 10 == 6:
+        print("Yes")
+    else:
+        print("No")
+
+Digit(int(input("Enter the digit:")))
+
+# 3. Write a function to print all the multiples for 7 between two numbers a and b in reverse
+def multiples(a, b):
+    for i in range(a, b+1):
+        if i%7 ==0:
+            print(i)
+
+multiples(12, 87)
+
+# 4. Ask the user for the username Check if the username is Joseph. If yes print Hi Joseph else print you are not Joseph
+
+def username(name):
+    if name =="Joseph":
+        print("Hi Joseph")
+    else:
+        print("Your not Joseph")
+
+    username("Joseph")
+
+ # 5. Given a list of numbers write a python program to print all the sum without using any library functions
+def list_sum(numbers):
+    total = 0
+    for num in numbers:
+        total += num
+    return total
+
+numbers = [1, 2, 3, 4, 5]
+print("Sum of the list:", list_sum(numbers))
